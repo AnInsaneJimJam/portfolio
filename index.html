@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ZK / DeFi Developer | Portfolio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
@@ -24,8 +28,11 @@
 
     <header id="hero">
         <div class="hero-content">
-            <p class="subtitle">Zero Knowledge & DeFi Architect</p>
-            <h1>Building the <span class="highlight">trustless</span> future.</h1>
+            <p class="subtitle" data-value="Zero Knowledge & DeFi Architect">Zero Knowledge & DeFi Architect</p>
+            <h1 class="glitch-wrapper">
+                <span class="glitch" data-content="Building the trustless future.">Building the <span
+                        class="highlight">trustless</span> future.</span>
+            </h1>
             <div class="tech-stack">
                 <span>[ Circom ]</span>
                 <span>[ Solidity ]</span>
@@ -35,7 +42,7 @@
             <a href="#work" class="cta-button">View Protocols</a>
         </div>
         <div class="hero-visual">
-            <!-- Canvas or SVG abstract animation could go here, for now using BG image -->
+            <canvas id="zk-canvas"></canvas>
         </div>
     </header>
 
@@ -46,8 +53,10 @@
         </div>
         <div class="about-grid">
             <div class="about-text">
-                <p>Specializing in <span class="highlight">Zero Knowledge Proofs</span> and privacy-preserving DeFi protocols. </p>
-                <p>I build systems where <strong>Code is Law</strong> and privacy is default, not optional. Leveraging math and cryptography to scale Ethereum.</p>
+                <p>Specializing in <span class="highlight">Zero Knowledge Proofs</span> and privacy-preserving DeFi
+                    protocols. </p>
+                <p>I build systems where <strong>Code is Law</strong> and privacy is default, not optional. Leveraging
+                    math and cryptography to scale Ethereum.</p>
                 <br>
                 <div class="stats">
                     <div class="stat-item">
@@ -121,4 +130,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
