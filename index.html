@@ -10,6 +10,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap"
         rel="stylesheet">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -22,22 +23,22 @@
         <div class="nav-links">
             <a href="#about">// about</a>
             <a href="#work">// work</a>
+            <a href="#arsenal">// arsenal</a>
             <a href="#contact">// contact</a>
         </div>
     </nav>
 
     <header id="hero">
         <div class="hero-content">
-            <p class="subtitle" data-value="Zero Knowledge & DeFi Architect">Zero Knowledge & DeFi Architect</p>
+            <p class="subtitle" data-value="Electronics Undergraduate @ IIT Roorkee">Electronics Undergraduate @ IIT Roorkee</p>
             <h1 class="glitch-wrapper">
-                <span class="glitch" data-content="Building the trustless future.">Building the <span
-                        class="highlight">trustless</span> future.</span>
+                <span class="glitch" data-content="Building the trustless future.">Building the <span class="highlight">trustless</span> future.</span>
             </h1>
             <div class="tech-stack">
+                <span>[ ZKVMs ]</span>
                 <span>[ Circom ]</span>
-                <span>[ Solidity ]</span>
                 <span>[ Rust ]</span>
-                <span>[ zk-SNARKs ]</span>
+                <span>[ Cryptography ]</span>
             </div>
             <a href="#work" class="cta-button">View Protocols</a>
         </div>
@@ -52,66 +53,181 @@
             <div class="line"></div>
         </div>
         <div class="about-grid">
-            <div class="about-text">
-                <p>Specializing in <span class="highlight">Zero Knowledge Proofs</span> and privacy-preserving DeFi
-                    protocols. </p>
-                <p>I build systems where <strong>Code is Law</strong> and privacy is default, not optional. Leveraging
-                    math and cryptography to scale Ethereum.</p>
-                <br>
-                <div class="stats">
-                    <div class="stat-item">
-                        <span class="number">3+</span>
-                        <span class="label">Audited Protocols</span>
-                    </div>
-                    <div class="stat-item">
-                        <span class="number">$50M+</span>
-                        <span class="label">TVL Secured</span>
-                    </div>
+            <div class="about-image-container">
+                <div class="image-wrapper">
+                     <img src="assets/profile.png" alt="Profile" class="profile-img">
                 </div>
+            </div>
+            <div class="about-text">
+                <p>I am an <span class="highlight">Electronics Undergraduate</span> student at <span class="highlight">IIT Roorkee</span>.</p>
+                <br>
+                <p>My love for circuits expands well beyond the acads, to the <span class="highlight">ZK world</span>. Though they are not the same, my love for both is immense. I highly believe that privacy is the next big thing, and all for good reasons.</p>
+                <br>
+                <p>I am currently diving into the logic behind <span class="highlight">Zero Knowledge Proofs</span>, working on smart contracts, and building decentralized applications.</p>
             </div>
         </div>
     </section>
 
     <section id="work">
         <div class="section-title">
-            <h2>02. Selected Work</h2>
+            <h2>02. Work</h2>
             <div class="line"></div>
         </div>
+
+        <!-- Current Focus -->
+        <h3 class="subsection-title">// Current Focus</h3>
         <div class="projects-grid">
             <article class="project-card">
-                <div class="project-image">
-                    <img src="assets/project_placeholder.png" alt="Privacy DEX">
-                </div>
                 <div class="project-info">
-                    <h3>ZK-Privacy DEX</h3>
-                    <p class="tech-tags">Circom, Solidity, React</p>
-                    <p>A decentralized exchange leveraging zk-SNARKs to prevent front-running and mask trade sizes.</p>
+                    <h3>ZKVM from Scratch</h3>
+                    <p class="tech-tags">Rust, Cryptography, VM</p>
+                    <p>Building a Zero Knowledge Virtual Machine from the ground up to understand the core mechanics of verifiable computation.</p>
                     <div class="links">
-                        <a href="#">GitHub</a>
-                        <a href="#">Live</a>
+                        <a href="https://github.com/AnInsaneJimJam/ZKVM-from-scratch" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <!-- Past Projects -->
+        <h3 class="subsection-title">// Past Projects</h3>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-info">
+                    <h3>Snarks from Scratch</h3>
+                    <p class="tech-tags">Cryptography, Math</p>
+                    <p>Implementation of zk-SNARKs protocols from first principles.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/snark-from-scratch" target="_blank">GitHub</a>
                     </div>
                 </div>
             </article>
             <article class="project-card">
-                <div class="project-image">
-                    <img src="assets/project_placeholder.png" alt="L2 Scaler">
-                </div>
                 <div class="project-info">
-                    <h3>Validium L2 Bridge</h3>
-                    <p class="tech-tags">Rust, Go, zk-Rollup</p>
-                    <p>High-throughput bridge solution for moving assets between L1 and Validium chains securely.</p>
+                    <h3>Distribution Markets</h3>
+                    <p class="tech-tags">Aptos, Move</p>
+                    <p>A decentralized market mechanism on the Aptos blockchain.</p>
                     <div class="links">
-                        <a href="#">GitHub</a>
-                        <a href="#">Whitepaper</a>
+                        <a href="https://github.com/aryanbaranwal001/aptos_distribution_markets" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-info">
+                    <h3>Transaction Plinko</h3>
+                    <p class="tech-tags">Blockchain, Gaming</p>
+                    <p>A transaction visualization and interaction experiment.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/transaction-plinko" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+             <article class="project-card">
+                <div class="project-info">
+                    <h3>Rescue Prime Hash</h3>
+                    <p class="tech-tags">Cryptography, Hashing</p>
+                    <p>Implementation of the Rescue Prime hash function optimized for ZK proofs.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/rescue-prime" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <!-- Open Source Contributions -->
+        <h3 class="subsection-title">// Open Source Contributions</h3>
+        <div class="projects-grid">
+            <article class="project-card">
+                <div class="project-info">
+                    <h3>Reth</h3>
+                    <p class="tech-tags">Rust, Ethereum</p>
+                    <p>Contributions to the Rust Ethereum (Reth) execution client.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/reth" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+            <article class="project-card">
+                <div class="project-info">
+                    <h3>Ream</h3>
+                    <p class="tech-tags">Open Source</p>
+                    <p>Contributions to the Ream project.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/ream" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+             <article class="project-card">
+                <div class="project-info">
+                    <h3>Compose</h3>
+                    <p class="tech-tags">Open Source</p>
+                    <p>Contributions to Compose.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/compose" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </article>
+             <article class="project-card">
+                <div class="project-info">
+                    <h3>Deimos</h3>
+                    <p class="tech-tags">Open Source</p>
+                    <p>Contributions to Deimos.</p>
+                    <div class="links">
+                        <a href="https://github.com/AnInsaneJimJam/deimos" target="_blank">GitHub</a>
                     </div>
                 </div>
             </article>
         </div>
     </section>
 
+    <section id="arsenal">
+        <div class="section-title">
+            <h2>03. Arsenal</h2>
+            <div class="line"></div>
+        </div>
+        <div class="arsenal-grid">
+            <!-- Tech Stack Icons -->
+            <div class="tech-category">
+                <h3>Languages</h3>
+                <div class="icon-grid">
+                    <i class="devicon-rust-plain" title="Rust"></i>
+                    <i class="devicon-solidity-plain" title="Solidity"></i>
+                    <i class="devicon-python-plain" title="Python"></i>
+                    <i class="devicon-cplusplus-plain" title="C++"></i>
+                    <i class="devicon-javascript-plain" title="JavaScript"></i>
+                    <i class="devicon-go-plain-wordmark" title="Go"></i>
+                </div>
+            </div>
+            <div class="tech-category">
+                <h3>ZK & Crypto</h3>
+                <div class="icon-grid">
+                    <!-- Custom or Devicon placeholders for niche ZK tools -->
+                    <!-- Using generic 'code' or similar if specific ZK logo missing in Devicon, 
+                         but Devicon has many. Using generic for Circom/Halo2 if not found, 
+                         or text fallback with icon style -->
+                    <div class="zk-icon" title="Circom">C</div>
+                    <div class="zk-icon" title="Halo2">H2</div>
+                    <div class="zk-icon" title="Plonky2">P2</div>
+                    <div class="zk-icon" title="SnarkJS">JS</div>
+                    <div class="zk-icon" title="Noir">N</div>
+                </div>
+            </div>
+            <div class="tech-category">
+                <h3>Blockchain</h3>
+                <div class="icon-grid">
+                    <i class="devicon-ethereum-plain" title="Ethereum"></i>
+                    <i class="devicon-hardhat-plain" title="Hardhat"></i>
+                    <!-- Foundry not in Devicon, using text/icon fallback -->
+                    <div class="zk-icon" title="Foundry">F</div>
+                    <div class="zk-icon" title="Aptos">A</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="contact">
         <div class="section-title">
-            <h2>03. Initialize Handshake</h2>
+            <h2>04. Initialize Handshake</h2>
             <div class="line"></div>
         </div>
         <div class="contact-content">
