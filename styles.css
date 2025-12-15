@@ -699,16 +699,19 @@ footer {
 
 /* Prompt Colors */
 .cmd-prompt { color: #fff; margin-right: 0.5rem; }
-.cmd-user { color: #fff; font-weight: bold; } /* White user like ref image */
-.cmd-host { color: #fff; } 
-.cmd-path { color: #fff; } /* Simplifying colors to match stark Mac styling */
+.cmd-user { color: #27c93f; font-weight: 700; } /* Terminal Green */
+.cmd-host { color: var(--accent-color); } /* Electric Yellow */
+.cmd-path { color: #4da6ff; } /* Terminal Blue */
 
-/* We can keep some color or go full monochrome. 
-   Ref image shows "jumpcloud@Jumpcloud ~ %" in white. 
-   Let's stick to white for realism, maybe keep subtle coloring if user prefers,
-   but ref image implies white/grey. I will override the JS-generated classes 
-   in styles to be white/bold to match the reference image exactly. 
-*/
+/* Restore colors that were overridden */
+.terminal-line {
+    margin-bottom: 0.2rem;
+    font-size: 1.1rem;
+    line-height: 1.5;
+    display: flex;
+    flex-wrap: wrap;
+    color: #fff; /* Default text color */
+}
 
 .boot-cursor {
     display: inline-block;
