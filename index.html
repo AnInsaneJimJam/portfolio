@@ -15,6 +15,23 @@
 </head>
 
 <body>
+    <!-- Boot Sequence Overlay -->
+    <div id="boot-overlay">
+        <div class="boot-terminal">
+            <div class="terminal-header">
+                <div class="terminal-buttons">
+                    <span class="btn red"></span>
+                    <span class="btn yellow"></span>
+                    <span class="btn green"></span>
+                </div>
+                <div class="terminal-title">0xJimJam — -zsh — 80x24</div>
+            </div>
+            <div id="terminal-text-area">
+                <!-- JS will populate this -->
+            </div>
+        </div>
+    </div>
+
     <div class="cursor-dot"></div>
     <div class="cursor-outline"></div>
 
@@ -30,11 +47,10 @@
 
     <header id="hero">
         <div class="hero-content">
-            <!-- Creative Terminal Name Prompt -->
-            <div class="terminal-prompt">
-                <span class="terminal-user">root</span>@<span class="terminal-host">0xJimJam</span>:<span
-                    class="terminal-path">~</span>$
-                <span class="blinking-cursor"></span>
+            <!-- Identity Badge -->
+            <div class="identity-badge">
+                <span class="badge-icon">◉</span>
+                <span class="badge-text">ID: <span class="highlight">0xJimJam</span></span>
             </div>
 
             <p class="subtitle" data-value="Electronics Undergraduate @ IIT Roorkee">Electronics Undergraduate @ IIT

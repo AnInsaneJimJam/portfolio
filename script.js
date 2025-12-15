@@ -247,4 +247,101 @@ window.addEventListener('resize', initCanvas);
 initCanvas();
 animateCanvas(); // Start animations
 
+/* =========================================
+   Boot Sequence Animation
+   ========================================= */
+document.addEventListener('DOMContentLoaded', () => {
+    const bootOverlay = document.getElementById('boot-overlay');
+    const terminalText = document.getElementById('terminal-text-area');
+
+    // Disable scroll initially
+    document.body.style.overflow = 'hidden';
+
+    const promptHTML = `<span class="cmd-user">root</span>@<span class="cmd-host">0xJimJam</span>:<span class="cmd-path">~</span>$ `;
+
+    // Helper to create a new line with prompt
+    function createLine(content = '', isPrompt = false) {
+        const line = document.createElement('div');
+        line.className = 'terminal-line';
+        if (isPrompt) {
+            line.innerHTML = promptHTML + content;
+        } else {
+            line.innerHTML = content;
+        }
+        terminalText.appendChild(line);
+        return line;
+    }
+
+    // Helper to type text into an element
+    async function typeText(element, text, speed = 50) {
+        // Find the last text node or create one
+        // Simpler: just append text to innerHTML for this effect
+        // We need to type ONLY the text part, preserving the prompt span if it exists
+        // But for "portfolio init", we can just append chars to the line
+
+        for (let i = 0; i < text.length; i++) {
+            element.innerHTML += text.charAt(i);
+            await new Promise(r => setTimeout(r, speed));
+        }
+    }
+
+    async function runBootSequence() {
+        // Initial delay
+        await new Promise(r => setTimeout(r, 800));
+
+        // Line 1: Prompt + Typing command
+        const line1 = document.createElement('div');
+        line1.className = 'terminal-line';
+        line1.innerHTML = promptHTML; // Start with prompt
+        // Add a cursor
+        const cursor = document.createElement('span');
+        cursor.className = 'boot-cursor';
+        line1.appendChild(cursor);
+        terminalText.appendChild(line1);
+
+        // Type "portfolio init"
+        const command = "portfolio init";
+        for (let i = 0; i < command.length; i++) {
+            // Insert before cursor
+            cursor.before(command.charAt(i));
+            await new Promise(r => setTimeout(r, 100)); // Typing speed
+        }
+
+        // Delay before "Enter"
+        await new Promise(r => setTimeout(r, 600));
+
+        // Move cursor to next actions (remove from line 1)
+        cursor.remove();
+
+        // Line 2: Output "Initialising..."
+        const line2 = createLine("Initialising portfolio website....");
+        await new Promise(r => setTimeout(r, 800));
+
+        // Line 3: Output "Building ZK..."
+        const line3 = createLine("Building a ZK proof(Not really)....");
+        await new Promise(r => setTimeout(r, 1500)); // Longer pause for effect
+
+        // Line 4: Success/Done
+        const line4 = createLine("<span style='color: #00ff00'>>> Success. Launching.</span>");
+        await new Promise(r => setTimeout(r, 800));
+
+        // Fade Out
+        bootOverlay.classList.add('fade-out');
+
+        // Allow scroll again
+        document.body.style.overflow = 'auto';
+
+        // Remove from DOM after transition
+        setTimeout(() => {
+            bootOverlay.remove();
+
+            // Trigger other animations (e.g. Hero text) if needed
+            // The existing scroll observer handles them as they appear
+        }, 1000);
+    }
+
+    // Start the sequence
+    runBootSequence();
+});
+
 console.log("ZK Proof Generation in Progress...");
