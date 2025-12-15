@@ -248,8 +248,60 @@ nav {
 
 /* Sections General */
 section {
-    padding: 8rem 10%;
+    padding: 4rem 10%;
+    /* Further reduced from 6rem */
     position: relative;
+}
+
+/* Terminal Prompt for Name */
+.terminal-prompt {
+    font-family: var(--font-code);
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: var(--secondary-text);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    width: fit-content;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.terminal-user {
+    color: #00ff00;
+    /* Terminal Green */
+    font-weight: 700;
+}
+
+.terminal-host {
+    color: var(--accent-color);
+}
+
+.terminal-path {
+    color: #4da6ff;
+    /* Blue */
+}
+
+.blinking-cursor {
+    display: inline-block;
+    width: 10px;
+    height: 1.2rem;
+    background-color: var(--text-color);
+    animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
 }
 
 .section-title {
