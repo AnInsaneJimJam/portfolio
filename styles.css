@@ -246,6 +246,35 @@ nav {
     box-shadow: 0 0 20px rgba(255, 255, 0, 0.4);
 }
 
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.github-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    text-decoration: none;
+    transition: all 0.3s;
+    background: rgba(255, 255, 0, 0.05);
+}
+
+.github-button i {
+    font-size: 1.8rem;
+}
+
+.github-button:hover {
+    background: var(--accent-color);
+    color: var(--bg-color);
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.4);
+}
+
 /* Sections General */
 section {
     padding: 4rem 10%;
