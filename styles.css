@@ -609,17 +609,37 @@ section {
     margin-bottom: 3rem;
 }
 
-.pgp-key {
-    margin-top: 4rem;
-    font-family: var(--font-code);
-    color: var(--secondary-text);
-    font-size: 0.9rem;
+/* Social Links */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 2rem;
 }
 
-.pgp-key code {
-    display: block;
-    margin-top: 0.5rem;
-    color: var(--text-color);
+.social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border: 1px solid var(--secondary-text);
+    border-radius: 50%;
+    color: var(--secondary-text);
+    text-decoration: none;
+    transition: all 0.3s;
+    cursor: none;
+}
+
+.social-icon i {
+    font-size: 1.8rem;
+}
+
+.social-icon:hover {
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 0 20px rgba(255, 255, 0, 0.3);
 }
 
 footer {
