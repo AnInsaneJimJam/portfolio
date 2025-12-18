@@ -532,7 +532,8 @@ section {
 }
 
 .icon-grid i:hover,
-.zk-icon:hover {
+.zk-icon:hover,
+.tool-logo:hover {
     color: var(--accent-color);
     transform: translateY(-5px) scale(1.1);
     text-shadow: 0 0 15px rgba(255, 255, 0, 0.5);
@@ -540,9 +541,39 @@ section {
     box-shadow: 0 0 15px rgba(255, 255, 0, 0.2);
 }
 
+/* Tool Logo Images */
+.tool-logo {
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+    transition: all 0.3s;
+    cursor: none;
+    filter: grayscale(100%) brightness(0.8);
+    position: relative;
+}
+
+.tool-logo:hover {
+    filter: grayscale(0%) brightness(1);
+}
+
+/* Tool Logo Wrapper for tooltip support */
+.tool-logo-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: none;
+}
+
+.tool-logo-wrapper:hover .tool-logo {
+    filter: grayscale(0%) brightness(1);
+    transform: translateY(-5px) scale(1.1);
+}
+
 /* Tooltip on hover */
 .icon-grid i::after,
-.zk-icon::after {
+.zk-icon::after,
+.tool-logo-wrapper::after {
     content: attr(title);
     position: absolute;
     bottom: -30px;
@@ -561,7 +592,8 @@ section {
 }
 
 .icon-grid i:hover::after,
-.zk-icon:hover::after {
+.zk-icon:hover::after,
+.tool-logo-wrapper:hover::after {
     opacity: 1;
 }
 
@@ -638,17 +670,22 @@ footer {
 .boot-terminal {
     width: 90%;
     max-width: 1000px;
-    height: 70vh; /* Bigger height */
-    background-color: #1e1e1e; /* Dark Grey like Mac */
+    height: 70vh;
+    /* Bigger height */
+    background-color: #1e1e1e;
+    /* Dark Grey like Mac */
     border-radius: 8px;
-    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); /* Deep shadow */
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    /* Deep shadow */
     display: flex;
     flex-direction: column;
-    overflow: hidden; /* For border radius */
+    overflow: hidden;
+    /* For border radius */
 }
 
 .terminal-header {
-    background-color: #2d2d2d; /* Header Grey */
+    background-color: #2d2d2d;
+    /* Header Grey */
     padding: 0.8rem 1rem;
     display: flex;
     align-items: center;
@@ -659,7 +696,8 @@ footer {
 .terminal-buttons {
     display: flex;
     gap: 8px;
-    position: absolute; /* Keep buttons left even if title centered */
+    position: absolute;
+    /* Keep buttons left even if title centered */
     left: 1rem;
 }
 
@@ -670,9 +708,17 @@ footer {
     display: inline-block;
 }
 
-.btn.red { background-color: #ff5f56; }
-.btn.yellow { background-color: #ffbd2e; }
-.btn.green { background-color: #27c93f; }
+.btn.red {
+    background-color: #ff5f56;
+}
+
+.btn.yellow {
+    background-color: #ffbd2e;
+}
+
+.btn.green {
+    background-color: #27c93f;
+}
 
 .terminal-title {
     color: #999;
@@ -686,22 +732,41 @@ footer {
     padding: 1rem;
     flex-grow: 1;
     overflow-y: auto;
-    color: #fff; /* White text for contrast */
+    color: #fff;
+    /* White text for contrast */
 }
 
 .terminal-line {
     margin-bottom: 0.2rem;
-    font-size: 1.1rem; /* Slightly larger readability */
+    font-size: 1.1rem;
+    /* Slightly larger readability */
     line-height: 1.5;
     display: flex;
     flex-wrap: wrap;
 }
 
 /* Prompt Colors */
-.cmd-prompt { color: #fff; margin-right: 0.5rem; }
-.cmd-user { color: #27c93f; font-weight: 700; } /* Terminal Green */
-.cmd-host { color: var(--accent-color); } /* Electric Yellow */
-.cmd-path { color: #4da6ff; } /* Terminal Blue */
+.cmd-prompt {
+    color: #fff;
+    margin-right: 0.5rem;
+}
+
+.cmd-user {
+    color: #27c93f;
+    font-weight: 700;
+}
+
+/* Terminal Green */
+.cmd-host {
+    color: var(--accent-color);
+}
+
+/* Electric Yellow */
+.cmd-path {
+    color: #4da6ff;
+}
+
+/* Terminal Blue */
 
 /* Restore colors that were overridden */
 .terminal-line {
@@ -710,14 +775,16 @@ footer {
     line-height: 1.5;
     display: flex;
     flex-wrap: wrap;
-    color: #fff; /* Default text color */
+    color: #fff;
+    /* Default text color */
 }
 
 .boot-cursor {
     display: inline-block;
     width: 10px;
     height: 1.2rem;
-    background-color: #aaa; /* Grey block cursor */
+    background-color: #aaa;
+    /* Grey block cursor */
     margin-left: 2px;
     animation: blink 1s step-end infinite;
 }
